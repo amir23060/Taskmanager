@@ -1,0 +1,97 @@
+.container {
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border-radius: 30px;
+  position: relative;
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+body,
+html {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+.info {
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #a9d6e5;
+  width: 100%;
+
+  justify-content: center;
+  height: 300px;
+  flex: 1;
+  align-items: center;
+  height: 100%;
+  position: relative;
+}
+.picture {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  height: 70%;
+  align-items: end;
+}
+.picture img {
+  height: 100%;
+  width: 30%;
+  border-radius: 8px;
+  box-shadow: 8px rgb(red, green, blue);
+}
+.headline {
+  font-size: 60px;
+  position: absolute;
+  right: 15%;
+  top: 10%;
+}
+.bio {
+  font-size: 20px;
+  position: absolute;
+  right: 15%;
+  top: 10%;
+  color: rgb(35, 34, 34, 0.7);
+}
+.info button {
+  width: 40%;
+  height: 40px;
+  border-radius: 30px;
+  font-size: 20px;
+  border: none;
+  position: absolute;
+  right: 35%;
+  transform: translateX(50%);
+  bottom: 15%;
+  background-color: #19747e;
+  color: white;
+}
+.describe {
+  width: 50%;
+  position: absolute;
+  right: 10%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+
+  background-color: #d1e8e2;
+  height: 50%;
+  bottom: 8%;
+  border-radius: 30px;
+  color: rgb(3, 2, 2);
+}
+.describe p {
+  width: 60%;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 17px;
+  padding: 5px;
+}

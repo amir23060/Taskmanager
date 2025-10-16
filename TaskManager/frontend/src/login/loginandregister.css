@@ -1,0 +1,59 @@
+.loginConatiner {
+  background-color: rgb(25, 72, 88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 950px;
+
+  flex-direction: column;
+  position: relative;
+  margin: 0;
+}
+.loginConatiner h1 {
+  position: absolute;
+  top: 20px;
+  font-size: 80px;
+  font-weight: 400;
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  padding: 10px;
+  position: relative;
+}
+.loginForm input {
+  border-radius: 7px;
+  height: 40px;
+  width: 300px;
+  border: none;
+  text-align: center;
+}
+
+.loginForm form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+.loginForm button {
+  background-color: rgb(10, 172, 121);
+  color: white;
+  position: absolute;
+  top: 160px;
+  height: 40px;
+  width: 300px;
+  padding: 0;
+  border-radius: 7px;
+}
+.loginForm p {
+  color: white;
+  position: absolute;
+  top: 190px;
+}
+.loginForm a {
+  color: rgb(176, 184, 184);
+}

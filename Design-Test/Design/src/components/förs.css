@@ -1,0 +1,30 @@
+.div {
+  width: 60%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 15px;
+}
+.text {
+  font-size: 20px;
+}
+.div2 {
+  width: 60%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 15px;
+  top: 500px;
+}
+.div3 {
+  width: 60%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 15px;
+  top: 900px;
+  padding-bottom: 100px;
+}

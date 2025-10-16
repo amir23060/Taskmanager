@@ -1,0 +1,83 @@
+.container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  height: 600px;
+}
+.profile {
+  background: rgb(219, 213, 213);
+  height: 350px;
+  width: 430px;
+  border-radius: 8px;
+  box-shadow: 1px rgb(61, 27, 27);
+}
+.profileInfo {
+  display: flex;
+  align-items: center;
+
+  padding: 8px;
+  font-size: 20px;
+  height: 83px;
+}
+
+.profileInfo label {
+  flex: 5;
+  margin-left: 10px;
+}
+.profileInfo p {
+  flex: 2;
+  text-align: center;
+}
+
+.body {
+  background: rgb(25, 72, 88);
+  margin: 0;
+  min-height: 100vh;
+}
+body,
+html {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+#editprofile {
+  list-style: none;
+  text-align: end;
+  margin-right: 40px;
+  color: blue;
+  height: 83px;
+}
+#editprofile a {
+  text-decoration: none;
+}
+#editprofile a:hover {
+  color: red;
+}
+.buttons {
+  height: 83px;
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  padding: 10px;
+}
+
+#save {
+  background: rgb(46, 222, 137);
+  border: none;
+  border-radius: 8px;
+  flex: 1;
+  height: 30px;
+}
+#cancel {
+  background: red;
+  border: none;
+  border-radius: 8px;
+  flex: 1;
+  height: 30px;
+}
+.profileInfo input {
+  height: 25px;
+  padding: 5px;
+}

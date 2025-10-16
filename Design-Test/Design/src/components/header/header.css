@@ -1,0 +1,36 @@
+.headerContainer {
+  background-image: url("../../assets/white.jpeg");
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  position: absolute;
+  right: 50%;
+  transform: translateX(50%);
+  top: 20px;
+  border: none;
+  border-radius: 30px;
+  height: 80px;
+}
+.navbar {
+  flex: 4;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 20px;
+  padding-right: 30px;
+}
+.navbar a {
+  text-decoration: none;
+  color: black;
+}
+.title {
+  flex: 1;
+  font-size: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: serif;
+  font-weight: 600;
+  padding-left: 10px;
+}
