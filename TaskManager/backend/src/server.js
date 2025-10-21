@@ -3,6 +3,8 @@ const connectDb = require("../src/config/database");
 const cors = require("cors");
 const router = require("../src/routes/userRoute");
 const taskRouter = require("../src/routes/taskroute");
+const dotenv = require("dotenv")
+dotenv.config()
 const app = express();
 app.use(express.json());
 app.use(cors());
